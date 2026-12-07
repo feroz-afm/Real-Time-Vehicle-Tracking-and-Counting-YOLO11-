@@ -171,3 +171,10 @@ docs/              # methodology, configuration, dataset, results, limitations
 - Horizontal line only.
 
 See [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
+
+## 🗺️ Roadmap
+- [ ] Polygon or slanted counting zones
+- [ ] Speed estimation from calibrated distance
+- [ ] Fine-tuned model for Bangladeshi vehicles (CNG, rickshaw, easy-bike)
+- [ ] Per-minute counts exported to CSV, with charts
+- [ ] Webcam / RTSP live stream
