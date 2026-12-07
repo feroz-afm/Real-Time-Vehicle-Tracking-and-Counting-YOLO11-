@@ -162,3 +162,12 @@ docs/              # methodology, configuration, dataset, results, limitations
 - The uploaded notebook does not include its saved outputs.
 - Run the quick-start command to get the annotated video and `summary.json`, which has per-class counts, the total and the up/down split.
 - See [docs/RESULTS.md](docs/RESULTS.md).
+
+## ⚠️ Limitations
+- No ground-truth comparison yet.
+- ID switches can cause double counts.
+- Class flicker (car ↔ truck).
+- COCO classes only.
+- Horizontal line only.
+
+See [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
