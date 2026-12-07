@@ -27,3 +27,7 @@ class LineCounter:
         self.counted_ids.add(track_id)
         self.counts[class_name] += 1
         return True
+
+    @property
+    def total(self):
+        return sum(self.counts.values())
