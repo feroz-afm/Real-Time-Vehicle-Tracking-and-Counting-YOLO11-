@@ -134,3 +134,21 @@ The original notebook is in [`notebooks/`](notebooks).
 - All settings: [docs/CONFIGURATION.md](docs/CONFIGURATION.md).
 - Tracker thresholds: [configs/bytetrack_low.yaml](configs/bytetrack_low.yaml).
 - Default run settings: [configs/default.yaml](configs/default.yaml).
+
+## 🗂️ Project structure
+```
+vehicle_counter/
+├── config.py      # classes, colours, Settings
+├── tracker.py     # ByteTrack config writer
+├── counter.py     # LineCounter (once per ID, per class, per direction)
+├── drawing.py     # boxes, centroids, labels, line, counters
+├── video.py       # video I/O + H.264 conversion
+└── pipeline.py    # process_frame / process_video
+run.py             # CLI
+configs/           # bytetrack_low.yaml, default.yaml
+notebooks/         # original Kaggle notebook
+examples/          # Python API example
+scripts/           # to_h264.sh
+tests/             # pytest
+docs/              # methodology, configuration, dataset, results, limitations
+```
