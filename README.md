@@ -199,3 +199,8 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 ## 📖 Citation
 If you use this project, please cite it with [CITATION.cff](CITATION.cff).
+
+## 🙏 Acknowledgements
+- [Ultralytics YOLO11](https://docs.ultralytics.com/models/yolo11/)
+- [ByteTrack](https://github.com/FoundationVision/ByteTrack)
+- [OpenCV](https://opencv.org/)
