@@ -24,3 +24,12 @@ def draw_track(frame, box, track_id, class_name):
     cv2.rectangle(frame, (x1, y_text - th - 6), (x1 + tw + 6, y_text + 4), (0, 0, 0), -1)
     cv2.putText(frame, label, (x1 + 3, y_text), FONT, ID_SCALE, TRACK_COLOR, ID_THICK, cv2.LINE_AA)
     return cx, cy
+
+
+def draw_counts(frame, counts, classes):
+    """Green per-class counters in the top-left corner (alphabetical, as in the notebook)."""
+    y = 40
+    for name in sorted(classes):
+        cv2.putText(frame, f"{name}: {counts.get(name, 0)}", (20, y), FONT, COUNT_SCALE, COUNT_COLOR,
+                    COUNT_THICK, cv2.LINE_AA)
+        y += 35
