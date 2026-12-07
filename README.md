@@ -83,3 +83,13 @@ Every count is also recorded as **down** (top → bottom) or **up** (bottom → 
 | Low ByteTrack thresholds | IDs keep going even when confidence dips |
 | `track_buffer=90` | IDs survive short occlusions, so fewer double counts |
 | Line at 62 % of the height | Vehicles are large and clearly separated there |
+
+## ⚙️ Installation
+```bash
+git clone https://github.com/feroz-afm/Real-Time-Vehicle-Tracking-and-Counting-YOLO11-.git
+cd Real-Time-Vehicle-Tracking-and-Counting-YOLO11-
+pip install -r requirements.txt
+```
+- The YOLO11 weights download automatically on the first run.
+- A GPU is recommended.
+- `ffmpeg` is needed for `--h264`.
