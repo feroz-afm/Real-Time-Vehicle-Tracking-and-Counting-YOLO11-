@@ -19,3 +19,13 @@ def open_video(path):
 def create_writer(path, fps, w, h):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     return cv2.VideoWriter(str(path), cv2.VideoWriter_fourcc(*"mp4v"), fps, (w, h))
+
+
+def to_h264(src, dst=None):
+    """Re-encode with libx264 / yuv420p / faststart so browsers and notebooks can play it."""
+    if not shutil.which("ffmpeg"):
+        raise RuntimeError("ffmpeg is not installed")
+    dst = dst or str(Path(src).with_name(Path(src).stem + "_h264.mp4"))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vcodec", "libx264", "-pix_fmt",
+                    "yuv420p", "-movflags", "+faststart", "-an", dst], check=True)
+    return dst
