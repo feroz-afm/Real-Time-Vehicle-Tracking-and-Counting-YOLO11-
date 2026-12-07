@@ -48,3 +48,7 @@ flowchart LR
     G --> I[Draw + write frame]
     H --> I
 ```
+
+### 1. Detection
+- **YOLO11m**, COCO-pretrained, with `imgsz=1280` and `conf=0.10`.
+- The large input size and low threshold keep **small and distant vehicles**, which a default setup would drop.
