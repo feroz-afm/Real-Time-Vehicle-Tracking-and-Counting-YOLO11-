@@ -211,3 +211,9 @@ If you use this project, please cite it with [CITATION.cff](CITATION.cff).
 ## 👤 Author
 **Md Feroz Ahmed**, CSE, Pundra University of Science & Technology
 [GitHub](https://github.com/feroz-afm) · [Kaggle](https://www.kaggle.com/mdferozahmedafm)
+
+<div align="center">
+
+⭐ If this project helped you, please give it a star!
+
+</div>
