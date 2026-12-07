@@ -34,3 +34,17 @@ The result is an annotated video with boxes, IDs, centroids and live per-class c
 - 🎬 Annotated MP4, plus a browser-playable H.264 copy
 - ⚙️ CLI and Python API; JSON summary of counts
 - ✅ Unit tests and GitHub Actions CI
+
+## 🧠 How it works
+```mermaid
+flowchart LR
+    A[Video frame] --> B[YOLO11m<br/>detect]
+    B --> C[ByteTrack<br/>IDs]
+    C --> D[Vehicle classes only]
+    D --> E[Centroid y]
+    E --> F{Crossed line?}
+    F -- first time --> G[Count +1]
+    F -- no --> H[Store y]
+    G --> I[Draw + write frame]
+    H --> I
+```
