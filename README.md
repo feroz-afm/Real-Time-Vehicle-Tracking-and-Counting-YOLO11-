@@ -70,3 +70,7 @@ if crossed and tid not in counted_ids:
 
 ### 4. Direction
 Every count is also recorded as **down** (top → bottom) or **up** (bottom → top), so two-way roads can be analysed.
+
+### 5. Output
+- Each frame shows yellow boxes, centroids, ID labels, the red counting line and the green counters.
+- OpenCV saves `mp4v`. ffmpeg converts it to **H.264** so it plays inline in Kaggle, browsers and LinkedIn.
