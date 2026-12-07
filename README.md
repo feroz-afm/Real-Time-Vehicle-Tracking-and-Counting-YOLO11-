@@ -190,3 +190,6 @@ See [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
 
 ## 🧪 Tech stack
 Python · Ultralytics YOLO11 · ByteTrack · OpenCV · NumPy · PyYAML · ffmpeg · Kaggle GPU
+
+## 🤝 Contributing
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
