@@ -157,3 +157,8 @@ docs/              # methodology, configuration, dataset, results, limitations
 - Sample traffic video: [Kaggle dataset](https://www.kaggle.com/datasets/mdferozahmedafm/vehicle-dataset-sample-feroz).
 - The model is COCO-pretrained YOLO11, used for inference only.
 - Details: [docs/DATASET.md](docs/DATASET.md).
+
+## 📊 Results
+- The uploaded notebook does not include its saved outputs.
+- Run the quick-start command to get the annotated video and `summary.json`, which has per-class counts, the total and the up/down split.
+- See [docs/RESULTS.md](docs/RESULTS.md).
