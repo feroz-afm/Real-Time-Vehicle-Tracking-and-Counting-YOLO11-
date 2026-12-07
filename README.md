@@ -193,3 +193,6 @@ Python · Ultralytics YOLO11 · ByteTrack · OpenCV · NumPy · PyYAML · ffmpeg
 
 ## 🤝 Contributing
 Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 📝 Changelog
+See [CHANGELOG.md](CHANGELOG.md).
