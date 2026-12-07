@@ -152,3 +152,8 @@ scripts/           # to_h264.sh
 tests/             # pytest
 docs/              # methodology, configuration, dataset, results, limitations
 ```
+
+## 🗃️ Dataset
+- Sample traffic video: [Kaggle dataset](https://www.kaggle.com/datasets/mdferozahmedafm/vehicle-dataset-sample-feroz).
+- The model is COCO-pretrained YOLO11, used for inference only.
+- Details: [docs/DATASET.md](docs/DATASET.md).
