@@ -25,3 +25,12 @@ The pipeline reads a traffic video frame by frame:
 3. A vehicle is **counted once** when its centroid crosses a red virtual line.
 
 The result is an annotated video with boxes, IDs, centroids and live per-class counters, useful for traffic monitoring and analytics.
+
+## ✨ Features
+- 🎯 Multi-class vehicle detection (bicycle, car, motorcycle, bus, truck)
+- 🔁 Persistent IDs with a tuned, low-threshold ByteTrack
+- 📏 Line-crossing counter: once per ID, per class, with **up and down direction**
+- 🖍️ Clear overlay: yellow boxes, centroid dots, `ID:12 car` labels, green counters
+- 🎬 Annotated MP4, plus a browser-playable H.264 copy
+- ⚙️ CLI and Python API; JSON summary of counts
+- ✅ Unit tests and GitHub Actions CI
