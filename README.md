@@ -123,3 +123,9 @@ summary = process_video("traffic.mp4", "outputs/result.mp4", Settings(model="yol
 print(summary["counts"], summary["direction"])
 ```
 See [examples/count_video.py](examples/count_video.py).
+
+## 📓 Kaggle notebook
+The original notebook is in [`notebooks/`](notebooks).
+- Open it on Kaggle.
+- Attach the dataset [vehicle-dataset-sample-feroz](https://www.kaggle.com/datasets/mdferozahmedafm/vehicle-dataset-sample-feroz).
+- Turn on a GPU and run all cells.
