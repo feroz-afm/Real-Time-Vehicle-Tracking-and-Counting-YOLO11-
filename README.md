@@ -67,3 +67,6 @@ crossed = (prev_y < LINE_Y <= cy) or (prev_y > LINE_Y >= cy)
 if crossed and tid not in counted_ids:
     counted_ids.add(tid); counts[name] += 1
 ```
+
+### 4. Direction
+Every count is also recorded as **down** (top → bottom) or **up** (bottom → top), so two-way roads can be analysed.
