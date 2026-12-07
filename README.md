@@ -102,3 +102,14 @@ Outputs:
 - `outputs/vehicle_tracking_counting.mp4`, the annotated video
 - `…_h264.mp4`, the browser-playable copy
 - `summary.json`, the counts
+
+## 🧰 CLI options
+| Flag | Default | Meaning |
+|---|---|---|
+| `--model` | `yolo11m.pt` | YOLO11 size (n/s/m/l/x) |
+| `--conf` | `0.10` | Detection confidence |
+| `--imgsz` | `1280` | Inference size |
+| `--line` | `0.62` | Line position (fraction of the height) |
+| `--tracker` | `configs/bytetrack_low.yaml` | Tracker config |
+| `--h264` | off | Also write an H.264 copy |
+| `--summary` | off | Save counts as JSON |
