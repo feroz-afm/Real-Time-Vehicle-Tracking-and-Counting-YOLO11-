@@ -129,3 +129,8 @@ The original notebook is in [`notebooks/`](notebooks).
 - Open it on Kaggle.
 - Attach the dataset [vehicle-dataset-sample-feroz](https://www.kaggle.com/datasets/mdferozahmedafm/vehicle-dataset-sample-feroz).
 - Turn on a GPU and run all cells.
+
+## 🛠️ Configuration
+- All settings: [docs/CONFIGURATION.md](docs/CONFIGURATION.md).
+- Tracker thresholds: [configs/bytetrack_low.yaml](configs/bytetrack_low.yaml).
+- Default run settings: [configs/default.yaml](configs/default.yaml).
