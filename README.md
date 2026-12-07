@@ -178,3 +178,12 @@ See [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
 - [ ] Fine-tuned model for Bangladeshi vehicles (CNG, rickshaw, easy-bike)
 - [ ] Per-minute counts exported to CSV, with charts
 - [ ] Webcam / RTSP live stream
+
+## ❓ FAQ
+**Why is a vehicle not counted?**
+- Its centroid may not have crossed the line, or it was not tracked on both sides.
+- Move the line with `--line`.
+
+**Why is a vehicle counted twice?**
+- Its ID changed after an occlusion.
+- Increase `track_buffer`.
