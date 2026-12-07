@@ -204,3 +204,6 @@ If you use this project, please cite it with [CITATION.cff](CITATION.cff).
 - [Ultralytics YOLO11](https://docs.ultralytics.com/models/yolo11/)
 - [ByteTrack](https://github.com/FoundationVision/ByteTrack)
 - [OpenCV](https://opencv.org/)
+
+## 📜 License
+[Apache License 2.0](LICENSE)
