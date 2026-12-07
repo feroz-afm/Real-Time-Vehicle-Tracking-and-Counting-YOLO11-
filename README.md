@@ -52,3 +52,8 @@ flowchart LR
 ### 1. Detection
 - **YOLO11m**, COCO-pretrained, with `imgsz=1280` and `conf=0.10`.
 - The large input size and low threshold keep **small and distant vehicles**, which a default setup would drop.
+
+### 2. Tracking
+- **ByteTrack** links boxes between frames.
+- The custom [config](configs/bytetrack_low.yaml) uses lower thresholds, so weak boxes still join tracks.
+- `track_buffer=90` keeps a lost vehicle's ID for about 3 s, through short occlusions.
