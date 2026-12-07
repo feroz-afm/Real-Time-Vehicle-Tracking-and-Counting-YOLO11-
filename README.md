@@ -74,3 +74,12 @@ Every count is also recorded as **down** (top → bottom) or **up** (bottom → 
 ### 5. Output
 - Each frame shows yellow boxes, centroids, ID labels, the red counting line and the green counters.
 - OpenCV saves `mp4v`. ffmpeg converts it to **H.264** so it plays inline in Kaggle, browsers and LinkedIn.
+
+## 💡 Why these settings?
+| Choice | Reason |
+|---|---|
+| `imgsz=1280` | Small vehicles keep enough pixels to be detected |
+| `conf=0.10` | Weak detections are passed on to the tracker instead of being dropped |
+| Low ByteTrack thresholds | IDs keep going even when confidence dips |
+| `track_buffer=90` | IDs survive short occlusions, so fewer double counts |
+| Line at 62 % of the height | Vehicles are large and clearly separated there |
