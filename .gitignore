@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.pt
+outputs/
+runs/
+*.mp4
+data/
+.DS_Store

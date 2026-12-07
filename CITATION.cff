@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Real-Time Vehicle Tracking and Counting with YOLO11"
+authors:
+  - family-names: Ahmed
+    given-names: Md Feroz
+type: software
+version: 1.1.0
+license: Apache-2.0
+repository-code: "https://github.com/feroz-afm/Real-Time-Vehicle-Tracking-and-Counting-YOLO11-"

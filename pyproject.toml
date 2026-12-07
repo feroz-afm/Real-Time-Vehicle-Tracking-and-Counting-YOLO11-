@@ -1,0 +1,17 @@
+[project]
+name = "vehicle-counter-yolo11"
+version = "1.0.0"
+description = "Real-time vehicle tracking and line-crossing counting with YOLO11, ByteTrack and OpenCV"
+authors = [{ name = "Md Feroz Ahmed", email = "ferozahmedafm@gmail.com" }]
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

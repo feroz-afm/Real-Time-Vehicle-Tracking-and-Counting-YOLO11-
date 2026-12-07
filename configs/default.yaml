@@ -1,0 +1,8 @@
+# Default run settings (same as the Kaggle notebook)
+model: yolo11m.pt
+conf: 0.10
+iou: 0.50
+imgsz: 1280
+line_ratio: 0.62
+tracker: configs/bytetrack_low.yaml
+classes: [bicycle, car, motorcycle, bus, truck]

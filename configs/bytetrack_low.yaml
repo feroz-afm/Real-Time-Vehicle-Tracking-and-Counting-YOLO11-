@@ -1,0 +1,8 @@
+# ByteTrack tuned for low-confidence detections and long occlusions (values from the notebook)
+tracker_type: bytetrack
+track_high_thresh: 0.15   # first association (Ultralytics default 0.25)
+track_low_thresh: 0.05    # second association for weak boxes
+new_track_thresh: 0.12    # start new tracks from weaker detections
+track_buffer: 90          # keep a lost track ~3 s at 30 FPS
+match_thresh: 0.8
+fuse_score: true
