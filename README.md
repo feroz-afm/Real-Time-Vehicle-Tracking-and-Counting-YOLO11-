@@ -187,3 +187,6 @@ See [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
 **Why is a vehicle counted twice?**
 - Its ID changed after an occlusion.
 - Increase `track_buffer`.
+
+## 🧪 Tech stack
+Python · Ultralytics YOLO11 · ByteTrack · OpenCV · NumPy · PyYAML · ffmpeg · Kaggle GPU
