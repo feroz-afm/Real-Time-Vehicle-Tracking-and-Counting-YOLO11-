@@ -93,3 +93,12 @@ pip install -r requirements.txt
 - The YOLO11 weights download automatically on the first run.
 - A GPU is recommended.
 - `ffmpeg` is needed for `--h264`.
+
+## 🚀 Quick start
+```bash
+python run.py --source "Vehicle Dataset Sample (Feroz).mp4" --h264 --summary outputs/summary.json
+```
+Outputs:
+- `outputs/vehicle_tracking_counting.mp4`, the annotated video
+- `…_h264.mp4`, the browser-playable copy
+- `summary.json`, the counts
