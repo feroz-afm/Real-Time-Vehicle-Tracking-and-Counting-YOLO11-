@@ -26,3 +26,34 @@ def process_frame(frame, result, names, counter, settings):
         counter.update(tid, name, cy)
     draw_counts(frame, counter.counts, settings.classes)
     return frame
+
+
+def process_video(video_in, video_out, settings=None, model=None, log_every=100):
+    """Run the full pipeline and return {'counts', 'total', 'direction', 'frames'}."""
+    settings = settings or Settings()
+    if model is None:
+        from ultralytics import YOLO
+        model = YOLO(settings.model)
+
+    cap, w, h, fps = open_video(video_in)
+    writer = create_writer(video_out, fps, w, h)
+    counter = LineCounter(int(h * settings.line_ratio))
+    frames = 0
+    try:
+        while True:
+            ok, frame = cap.read()
+            if not ok:
+                break
+            frames += 1
+            result = model.track(frame, persist=True, tracker=settings.tracker, conf=settings.conf,
+                                 iou=settings.iou, imgsz=settings.imgsz, device=settings.device, verbose=False)[0]
+            writer.write(process_frame(frame, result, model.names, counter, settings))
+            if log_every and frames % log_every == 0:
+                print(f"{frames} frames, total counted: {counter.total}")
+    finally:
+        cap.release()
+        writer.release()
+    summary = {"counts": dict(counter.counts), "total": counter.total, "direction": dict(counter.direction),
+               "frames": frames, "output": str(video_out)}
+    print("Done:", summary)
+    return summary
