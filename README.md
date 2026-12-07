@@ -113,3 +113,13 @@ Outputs:
 | `--tracker` | `configs/bytetrack_low.yaml` | Tracker config |
 | `--h264` | off | Also write an H.264 copy |
 | `--summary` | off | Save counts as JSON |
+
+## 🐍 Python API
+```python
+from vehicle_counter.config import Settings
+from vehicle_counter.pipeline import process_video
+
+summary = process_video("traffic.mp4", "outputs/result.mp4", Settings(model="yolo11n.pt", line_ratio=0.55))
+print(summary["counts"], summary["direction"])
+```
+See [examples/count_video.py](examples/count_video.py).
