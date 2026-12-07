@@ -57,3 +57,13 @@ flowchart LR
 - **ByteTrack** links boxes between frames.
 - The custom [config](configs/bytetrack_low.yaml) uses lower thresholds, so weak boxes still join tracks.
 - `track_buffer=90` keeps a lost vehicle's ID for about 3 s, through short occlusions.
+
+### 3. Counting
+- For every ID, the code remembers the centroid's previous `y`.
+- If it moves from one side of the line to the other, the vehicle is counted **once**.
+- Code: [`vehicle_counter/counter.py`](vehicle_counter/counter.py).
+```python
+crossed = (prev_y < LINE_Y <= cy) or (prev_y > LINE_Y >= cy)
+if crossed and tid not in counted_ids:
+    counted_ids.add(tid); counts[name] += 1
+```
