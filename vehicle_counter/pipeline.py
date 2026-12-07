@@ -17,3 +17,12 @@ def iter_tracks(result, names, allowed):
         name = names.get(int(c), str(int(c)))
         if name in allowed:
             yield (int(x1), int(y1), int(x2), int(y2)), int(tid), name
+
+
+def process_frame(frame, result, names, counter, settings):
+    draw_line(frame, counter.line_y)
+    for box, tid, name in iter_tracks(result, names, settings.classes):
+        _, cy = draw_track(frame, box, tid, name)
+        counter.update(tid, name, cy)
+    draw_counts(frame, counter.counts, settings.classes)
+    return frame
