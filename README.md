@@ -196,3 +196,6 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 📝 Changelog
 See [CHANGELOG.md](CHANGELOG.md).
+
+## 📖 Citation
+If you use this project, please cite it with [CITATION.cff](CITATION.cff).
