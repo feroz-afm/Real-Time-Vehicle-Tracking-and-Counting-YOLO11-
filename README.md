@@ -17,3 +17,11 @@
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue)
 
 </div>
+
+## 📌 Overview
+The pipeline reads a traffic video frame by frame:
+1. **YOLO11** finds bicycles, cars, motorcycles, buses and trucks.
+2. **ByteTrack** gives each vehicle a unique ID.
+3. A vehicle is **counted once** when its centroid crosses a red virtual line.
+
+The result is an annotated video with boxes, IDs, centroids and live per-class counters, useful for traffic monitoring and analytics.
