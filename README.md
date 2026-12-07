@@ -207,3 +207,7 @@ If you use this project, please cite it with [CITATION.cff](CITATION.cff).
 
 ## 📜 License
 [Apache License 2.0](LICENSE)
+
+## 👤 Author
+**Md Feroz Ahmed**, CSE, Pundra University of Science & Technology
+[GitHub](https://github.com/feroz-afm) · [Kaggle](https://www.kaggle.com/mdferozahmedafm)
